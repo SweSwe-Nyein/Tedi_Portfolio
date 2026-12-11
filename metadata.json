@@ -1,0 +1,6 @@
+{
+  "name": "Glaze — Crafted for Motion",
+  "description": "Glaze, the first video editor you can build on.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
