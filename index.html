@@ -1481,7 +1481,7 @@
       height: 7.5em;
       border: .2em solid #f2c200;
       pointer-events: none;
-      z-index: 1;
+      z-index: 0;
     }
 
     #trend-section .naive-scribble {
@@ -1830,13 +1830,13 @@
         pointer-events: auto;
       }
       #trend-exp-1 .collage-stage {
-        aspect-ratio: 1 / 0.94;
+        aspect-ratio: 1 / 0.86;
       }
       #trend-exp-2 .collage-stage {
-        aspect-ratio: 1 / 0.92;
+        aspect-ratio: 1 / 1.04;
       }
       #trend-exp-3 .collage-stage {
-        aspect-ratio: 1 / 0.94;
+        aspect-ratio: 1 / 0.88;
       }
       #trend-exp-4 .collage-stage {
         aspect-ratio: 1 / 0.96;
@@ -3908,23 +3908,31 @@
         // Collage pieces placed on right half of slides 1-4 so experience text stays unobstructed
         const collages = {
           1: [
-            { src: '/assets/aistudio/image_2e704ea2.png', alt: 'Cassette listening editorial artwork', z: 1, desktop: { l: 46.5, t: 40.5, w: 16.8 }, mobile: { l: 0, t: 38, w: 34.2 } },
-            { src: '/assets/aistudio/image_f7e8aa6f.png', alt: 'Mind&Growth experiential booth design and elevation', z: 1, desktop: { l: 77.5, t: 25.0, w: 16.8 }, mobile: { l: 63.0, t: 20, w: 34.2 } },
-            { src: '/assets/aistudio/image_4284efd6.png', alt: 'Dalstrong knife campaign creative', z: 2, desktop: { l: 48.5, t: 10.0, w: 14.0 }, mobile: { l: 4, t: 2, w: 28.5 } },
-            { src: '/assets/aistudio/image_f34e68a6.png', alt: 'Spartan HLS 2.0 launch sale static ad', z: 2, desktop: { l: 64.5, t: 19.5, w: 14.0 }, mobile: { l: 36.5, t: 13, w: 28.5 } },
-            { src: '/assets/aistudio/image_c4e28a4e.png', alt: 'Moonglow Jewelry milestone necklace ad', z: 3, desktop: { l: 60.8, t: 52.0, w: 14.0 }, mobile: { l: 29.0, t: 52, w: 28.5 } }
+            { src: '/assets/aistudio/image_80c116e3.png', alt: 'Sit-n-Listen brand logo mark', z: 1, desktop: { l: 63.8, t: 8.5, w: 13.2 }, mobile: { l: 39.2, t: 3, w: 29.8 } },
+            { src: '/assets/aistudio/image_2e704ea2.png', alt: 'Cassette listening editorial artwork', z: 1, desktop: { l: 58.5, t: 52.8, w: 15.8 }, mobile: { l: 27.2, t: 58, w: 35.7 } },
+            { src: '/assets/aistudio/image_55098bfa.png', alt: 'Mind&Growth experiential booth design and elevation', z: 1, desktop: { l: 74.2, t: 37.5, w: 15.8 }, mobile: { l: 62.5, t: 38, w: 35.7 } },
+            { src: '/assets/aistudio/image_4284efd6.png', alt: 'Dalstrong knife campaign creative', z: 2, desktop: { l: 49.5, t: 13.5, w: 13.2 }, mobile: { l: 7.0, t: 8, w: 29.8 } },
+            { src: '/assets/aistudio/image_c4e28a4e.png', alt: 'Moonglow Jewelry milestone necklace ad', z: 2, desktop: { l: 76.2, t: 5.5, w: 13.2 }, mobile: { l: 67.2, t: 0, w: 29.8 } },
+            { src: '/assets/aistudio/image_f34e68a6.png', alt: 'Spartan HLS 2.0 launch sale static ad', z: 2, desktop: { l: 61.2, t: 30.5, w: 13.2 }, mobile: { l: 33.4, t: 31, w: 29.8 } },
+            { src: '/assets/aistudio/image_854d98c6.png', alt: 'Translucent panels installation concept and render', z: 3, desktop: { l: 46.5, t: 39.5, w: 15.8 }, mobile: { l: 0, t: 41, w: 35.7 } }
           ],
           2: [
-            { src: '/assets/aistudio/image_0d39eb50.png', alt: 'Your Most Important Customer Is Now Alexa graphic', desktop: { l: 50.8, t: 16.5, w: 17.6 }, mobile: { l: 5.5, t: 9, w: 38.5 } },
-            { src: '/assets/aistudio/image_eb2f4641.png', alt: 'Thrival Case Study #1 Organic Ranking graphic', desktop: { l: 48.5, t: 59.5, w: 21.1 }, mobile: { l: 1, t: 62, w: 46.2 } },
-            { src: '/assets/aistudio/image_63ce7725.png', alt: '3 teams 1 algorithm webinar creative', desktop: { l: 71.5, t: 10.0, w: 19.5 }, mobile: { l: 51, t: 2, w: 42.6 } },
-            { src: '/assets/aistudio/image_b218f6b1.png', alt: 'Amazon Business Reports editorial banner', desktop: { l: 72.5, t: 48.5, w: 21.1 }, mobile: { l: 53, t: 49, w: 46.2 } }
+            { src: '/assets/aistudio/image_63ce7725.png', alt: '3 teams 1 algorithm webinar creative', z: 1, desktop: { l: 61.5, t: 16.0, w: 15.26 }, mobile: { l: 32.6, t: 12.5, w: 33.9 } },
+            { src: '/assets/aistudio/image_f011c36f.png', alt: 'How to Build a PPC Architecture That Scales graphic', z: 2, desktop: { l: 62.5, t: 45.8, w: 13.8 }, mobile: { l: 34.8, t: 48.5, w: 30.6 } },
+            { src: '/assets/aistudio/image_0d39eb50.png', alt: 'Your Most Important Customer Is Now Alexa graphic', z: 3, desktop: { l: 48.2, t: 5.5, w: 13.8 }, mobile: { l: 3.1, t: 0, w: 30.6 } },
+            { src: '/assets/aistudio/image_eb2f4641.png', alt: 'Thrival Case Study #1 Organic Ranking graphic', z: 3, desktop: { l: 73.2, t: 6.2, w: 16.56 }, mobile: { l: 58.6, t: 1, w: 36.8 } },
+            { src: '/assets/aistudio/image_b218f6b1.png', alt: 'Amazon Business Reports editorial banner', z: 3, desktop: { l: 46.8, t: 38.0, w: 16.56 }, mobile: { l: 0, t: 39, w: 36.8 } },
+            { src: '/assets/aistudio/image_ad1131be.png', alt: 'The Tariff Paradox comparison graphic', z: 3, desktop: { l: 76.0, t: 23.0, w: 13.8 }, mobile: { l: 64.8, t: 22, w: 30.6 } },
+            { src: '/assets/aistudio/image_d6185292.png', alt: 'Scaling is not the goal sustainable growth is graphic', z: 3, desktop: { l: 49.5, t: 55.2, w: 13.8 }, mobile: { l: 6.0, t: 60, w: 30.6 } },
+            { src: '/assets/aistudio/image_b48be6ef.png', alt: 'From 50 Results to 5 Recommendations graphic', z: 3, desktop: { l: 74.8, t: 55.5, w: 16.56 }, mobile: { l: 62.2, t: 60.5, w: 36.8 } }
           ],
           3: [
-            { src: '/assets/aistudio/image_baa5a634.png', alt: '717_Ad AI video commercial frame', z: 1, desktop: { l: 61.5, t: 25.5, w: 22.5 }, mobile: { l: 25.5, t: 16, w: 50.8 } },
-            { src: '/assets/aistudio/image_d180f749.png', alt: 'TRUE CLASSIC AI video commercial frame', z: 2, desktop: { l: 50.5, t: 13.5, w: 13.5 }, mobile: { l: 1, t: 2, w: 30.5 } },
-            { src: '/assets/aistudio/image_d81a20ca.png', alt: 'AMP_Ad AI video commercial frame', z: 3, desktop: { l: 57.5, t: 52.5, w: 22.5 }, mobile: { l: 16.5, t: 50, w: 50.8 } },
-            { src: '/assets/aistudio/image_ea58981e.png', alt: 'Polovera_Ad AI video commercial frame', z: 4, desktop: { l: 80.5, t: 41.0, w: 13.5 }, mobile: { l: 68.5, t: 36, w: 30.5 } }
+            { src: '/assets/aistudio/image_eae7be16.png', alt: 'X-All_Ad AI video commercial frame', z: 1, desktop: { l: 73.8, t: 14.5, w: 19.0 }, mobile: { l: 57.0, t: 2, w: 42.0 } },
+            { src: '/assets/aistudio/image_ea58981e.png', alt: 'Polovera_Ad AI video commercial frame', z: 2, desktop: { l: 73.1, t: 42.5, w: 11.4 }, mobile: { l: 55.5, t: 43, w: 25.2 } },
+            { src: '/assets/aistudio/image_baa5a634.png', alt: '717_Ad AI video commercial frame', z: 3, desktop: { l: 57.6, t: 29.0, w: 19.0 }, mobile: { l: 21.2, t: 24, w: 42.0 } },
+            { src: '/assets/aistudio/image_d180f749.png', alt: 'TRUE CLASSIC AI video commercial frame', z: 4, desktop: { l: 48.0, t: 18.5, w: 11.4 }, mobile: { l: 0, t: 8, w: 25.2 } },
+            { src: '/assets/aistudio/image_4481c55e.png', alt: 'NakedCases_Ad AI video commercial frame', z: 4, desktop: { l: 83.2, t: 32.0, w: 9.33 }, mobile: { l: 77.8, t: 27, w: 20.6 } },
+            { src: '/assets/aistudio/image_d81a20ca.png', alt: 'AMP_Ad AI video commercial frame', z: 5, desktop: { l: 53.8, t: 52.2, w: 19.0 }, mobile: { l: 12.8, t: 57, w: 42.0 } }
           ],
           4: [
             { src: '/assets/aistudio/image_979acc16.png', alt: 'Greige Black Friday email campaign design', z: 1, desktop: { l: 81.2, t: 18.5, w: 11.8 }, mobile: { l: 73.2, t: 10, w: 26.0 } },
