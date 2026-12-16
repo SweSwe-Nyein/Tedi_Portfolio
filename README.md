@@ -6,4 +6,7 @@
 
 ## Preview
 
-[![Tedi Yon Portfolio Preview](./assets/portfolio-preview.png)](https://www.tediyon.design/)
+<img width="1457" height="799" alt="Screenshot 2026-12-16 at 4 47 44 PM" src="https://github.com/user-attachments/assets/bdf128e5-1119-4eb5-9624-fba73629aa07" />
+
+
+
